@@ -1,6 +1,8 @@
-### Robot Joint Forward Kinematics
+## Robot Joint Forward Kinematics
 
-|__Variables__|__Type__|__Default Value__|__Description__|
+### Class Parameters
+
+|__Parameter__|__Type__|__Default Value__|__Description__|
 |:---|---|---|---:|
 |Axis|Vector3|NA| axis of rotation for the joint |
 |StartOffset|Vector3|NA| degrees of rotation of the joint|
@@ -18,6 +20,7 @@
 |NegativeJointBool|bool| false | moves the robot in the negative degree (only accessible through buttons)|
 
 
+### Methods
 
 |__Class__|__Method__|__Description__|__Key__|
 |:---|---|---|---:|
