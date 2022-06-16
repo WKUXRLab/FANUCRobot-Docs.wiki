@@ -24,4 +24,5 @@ To Build the application for Oculus Quest 2 or Windows:
 - Thats it
 
 
-There are no extra steps to make it available for any platform. Though it is recommended to play the project through the oculus link you can test it on both platforms 
+There are no extra steps to make it available for any platform. Though it is recommended to play the project through the oculus link you can test it on both platforms.
+PD: When running the project on windows, the Hand Tracking 2.0 does not work since the Android Manifest only runs when it is directly deployed to the quest.
