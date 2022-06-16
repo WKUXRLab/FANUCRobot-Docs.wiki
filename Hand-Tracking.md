@@ -15,6 +15,8 @@ In the past there were issues with custom made buttons. They usually did not fol
 
 ## MRTK
 
+![](https://github.com/WKUXRLab/FANUCRobot-Docs/blob/main/Images/MRTK_example_hand.png)
+
 While the player is taking quizzes and changing settings. They will be using the MRTK solution for the hand tracking. The main reason we decided to use MRTK was due to the different types of tools it offered for the User Interface.
 
 MRTK and the Oculus SDK do not work if they are in the same scene. Therefore we use the ___Switch___ script to indicate the next level.
