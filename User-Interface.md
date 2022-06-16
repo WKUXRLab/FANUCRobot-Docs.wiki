@@ -3,10 +3,13 @@
 The Main Menu consist of 4 Parts:
 
 ### Start
-
+First Submenu, appears by default at the beginning of the project.
 ### Options
 ### Select Level
 ### Quit
+
+
+### General Functionality of Menu
 
 Al the submenus belong to a different parent inside the MenuProto object.
 
