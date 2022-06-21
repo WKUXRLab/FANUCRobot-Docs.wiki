@@ -6,6 +6,8 @@ The robot setup in the project is illustrated by the following image:
 All the 6 joints of the FANUC Robot are visible on this screenshot
 ### Class Parameters
 
+These are all the variables used inside the class
+
 |__Parameter__|__Type__|__Default Value__|__Description__|
 |:---|---|---|---:|
 |Axis|Vector3|NA| axis of rotation for the joint |
@@ -25,7 +27,7 @@ All the 6 joints of the FANUC Robot are visible on this screenshot
 
 
 ### Methods
-
+These are all the functions used for the FK class
 |__Class__|__Method__|__Description__|__Key__|
 |:---|---|---|---:|
 |RobotJoint|getEuler()|returns a Vector3 with the local rotation of the joint| NA |
