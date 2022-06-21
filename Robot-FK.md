@@ -1,5 +1,9 @@
 ## Robot Joint Forward Kinematics
+The robot setup in the project is illustrated by the following image:
 
+![](https://github.com/WKUXRLab/FANUCRobot-Docs/blob/main/Images/RobotJoints.png)
+
+All the 6 joints of the FANUC Robot are visible on this screenshot
 ### Class Parameters
 
 |__Parameter__|__Type__|__Default Value__|__Description__|
@@ -25,8 +29,14 @@
 |__Class__|__Method__|__Description__|__Key__|
 |:---|---|---|---:|
 |RobotJoint|getEuler()|returns a Vector3 with the local rotation of the joint| NA |
-|FirstJoint|RotatePositiveX_Joint1()|rotates first joint in positive x axis by adding a float number (motion * speed) to the current x position| A |
-|FirstJoint|RotateNegativeX_Joint1()|rotates first joint in negative x axis by substracting a float number (motion * speed) to the current x position| D |
-|FirstJoint|setSpeed(float)|sets the speed of the movement of the joint. It is controlled through the ScriptController| NA |
-|FirstJoint|getCurrentJoint1()|returns the local rotation of the Joint | NA |
-|FirstJoint|setCurrent(float)|sets the current value for the joint rotation (it is useful to reset the value when changing from IK to FK)| I |
+|RobotJoint|AxisPos()|rotates first joint in positive x axis by adding a float number (motion * speed) to the current rotation| A |
+|RobotJoint|AxisNeg()|rotates first joint in negative x axis by substracting a float number (motion * speed) to the current rotation| D |
+|RobotJoint|getEulerJoint()|sets the speed of the movement of the joint. It is controlled through the ScriptController| NA |
+|RobotJoint|resetCurrent()|resets the degree rotation of the joint to 0 | NA |
+|RobotJoint|setSpeed(float)|sets the speed value for the joint rotation (it only works during FK mode not in IK)| +% and -% |
+|RobotJoint|getCurrentJoint()|returns the current joint rotation| D |
+|RobotJoint|setCurrent(float)|sets the rotation of the joint| NA |
+|RobotJoint|AddJointSpeed()|Adds 0.1 to the float speed (does not allow to get above 1) | NA |
+|RobotJoint|SubstractJointSpeed()|Substracts 0.1 to the float speed (does not allow to get lower than 0) | NA |
+|RobotJoint|PositiveJointCall(bool)|Rotates the joint in the positive direction | NA |
+|RobotJoint|NegativeJointCall(bool)|Rotates the joint in the negative direction | NA |
