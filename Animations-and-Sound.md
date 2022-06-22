@@ -12,4 +12,15 @@ After Cleaning the keyframes, the animation was retargeted to an entired version
 
 ## Sound
 
+All the voice recording were done through Audacity and Alan was again our voice actor.
+
+Every other sound effect during the gameplay belongs to Oculus SDK or was edited with DaVinci Resolve
+
 ## Synchronization
+
+To synchronize the animation of Guy with his voice, the project uses 2 scipts:
+
+### Guy Animation Set
+The purpose of this script is to delay the sound recording so that it begins once the animation starts. To achieve this please take a look at the screenshot below
+
+### 
