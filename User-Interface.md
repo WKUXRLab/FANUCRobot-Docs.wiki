@@ -1,6 +1,11 @@
 ## Main Menu
 
 The Main Menu consist of 4 Parts:
+- [Start](#Start)
+- [Options](#Options)
+- [Select Level](#Select_Level)
+- [Quit](#Quit)
+
 
 ### Start
 First Submenu, appears by default at the beginning of the project.
@@ -11,7 +16,7 @@ First Submenu, appears by default at the beginning of the project.
 
 ### General Functionality of Menu
 
-Al the submenus belong to a different parent inside the MenuProto object.
+All the submenus belong to a different parent inside the MenuProto object.
 
 The script __Disable__ takes care of disabling different submenus of the menu and enabling other ones.
 
@@ -20,6 +25,37 @@ It includes a delay between submenus to make sure the player does not press a bu
 The Script __FollowMeToggle__ allows the UI to follow the player, though it appears from the bottom and could be hard to reach. Which is why it is disabled by default.
 
 ## Quizzes
+Works for MRTK and should work with regular UI menu as well. (Just needs GameObjects which act like buttons to assign the methods to on click / press.)
+
+![](https://github.com/WKUXRLab/FANUCRobot-Docs/blob/main/Images/Menu_2.png)
+
+The Required Inputs for The script to work are:
+|__Class__|__Parameters__|__Description__|
+|:---|---|---:|
+|Menu_2|Next Scene|The name of the scene you would like to load once the quiz is complete|
+|Menu_2|Menu Buttons|The parent object which holds all of the 4 button game objects|
+|Menu_2|Good |A game object you wish to be displayed when the user gets a question correct|
+|Menu_2|No| A game object you wish to be displayed when the user gets a question incorrect|
+|Menu_2|Question, A, B, C, D |The game objects holding the text of the question and 4 answers, in the form of TextMeshPro|
+|Menu_2|Correct Button |The correct button (only define one)|
+|Menu_2|Wrong 1, Wrong 2, Wrong 3| The wrong buttons (only define three)|
+|Menu_2|A Button, B Button, C Button, D Button |The positions which the buttons for the answers should display|
+|Menu_2|Path Of Qs |The text file in which the questions are stored|
+
+|__Class__|__Method__|__Description__|
+|:---|---|---:|
+|Menu_2|next()|Intended to be set to the Correct Button, On Press|
+|Menu_2|wrong()|Intended to be set to the Wrong 1, Wrong 2, and Wrong 3 buttons, On Press|
+|Menu_2|singleMenuCorrect(GameObject menu)|Hides the buttons and question text and Shows the correct answer text for a few seconds|
+|Menu_2|incorrect(GameObject currentMenu)|Hides the buttons and question text and Shows the incorrect answer text for a few seconds|
+|Menu_2|done(GameObject currentMenu)|Template IEnumerator which waits for 3 seconds|
+|Menu_2|falsch()|Just prints false in the debug log, for testing wrong answers attach to On Press|
+|Menu_2|updateQuestion()|Using the array which holds the questions, correct answers (a, b, c or d) and answers, updates the displayed text|
+|Menu_2|hideQuestion()|Disables the visibility of all question text|
+|Menu_2|updateQuestion()|Using the array which holds the questions, correct answers (a, b, c or d) and answers, updates the displayed text|
+|Menu_2|showQuestion()|Enables the visibility of all question text|
+|Menu_2|buttonCorrectSwitch()|or each correct answer case (a, b, c or d), moves the correct button (correctButton.transform.position) to the correct answer position|
+
 
 ## Teach Pendant
 
