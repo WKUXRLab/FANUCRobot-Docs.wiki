@@ -6,13 +6,37 @@ The Main Menu consist of 4 Parts:
 - [Select Level](#Select_Level)
 - [Quit](#Quit)
 
+![](https://github.com/WKUXRLab/FANUCRobot-Docs/blob/main/Images/MRTK_example_hand.png)
 
 ### Start
 First Submenu, appears by default at the beginning of the project.
+
+The Start menu contains all the other options for the submenus
+
+But it also has the script __swtich__ which allow to define the next scene to be loaded. The switch script is called once the first button of the Start submenu is pressed
+
 ### Options
+
+The options menu are used to adjust the volume and the grabbable teach pendant.
+Right now there are 2 ways for the teach pendant to be used with hand tracking:
+
+- Attached to the hand (by default)
+
+- Grabbable (user grabs the teach pendant )
+
+
 ### Select Level
+
+Although there are more than 15 playable levels. Only a few of them are accessible through the level selector.
+This is intentional to prevent confusion with the amount of levels and their name. It also prevents the user to skip related sections of the different levels.
+
+The main 6 levels are shown in the level selector and each level is loaded using the __switch__ script once the user presses that button
+
 ### Quit
 
+The Quit menu only asks the player if they are sure they want to quit the game.
+
+If yes, the game exits but if no it just goes back to the start submenu
 
 ### General Functionality of Menu
 
@@ -57,6 +81,10 @@ The Required Inputs for The script to work are:
 |Menu_2|buttonCorrectSwitch()|or each correct answer case (a, b, c or d), moves the correct button (correctButton.transform.position) to the correct answer position|
 
 
-## Teach Pendant
-
 ## Game Menu
+
+The game menu can be called in-game show a bunny gesture with the left hand.
+Oculus SDK will recognize the gesture and will enable the game menu object.
+Here the player can exit the game, resume the level or go back to the main menu
+
+This is not the Oculus Quest 2 Menu
