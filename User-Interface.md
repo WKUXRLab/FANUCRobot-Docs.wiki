@@ -32,6 +32,10 @@ This is intentional to prevent confusion with the amount of levels and their nam
 
 The main 6 levels are shown in the level selector and each level is loaded using the __switch__ script once the user presses that button
 
+#### Sandbox Level
+
+There is an additional level that contains all the functionalities of the training levels without the time constrains and Guy. This game mode is intended to allow the player to practice with the robot functionalities as much as they want without any pressure or distractions.
+
 ### Quit
 
 The Quit menu only asks the player if they are sure they want to quit the game.
